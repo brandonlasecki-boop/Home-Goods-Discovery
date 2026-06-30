@@ -542,10 +542,10 @@ export default function DiscoveryClient({
         </div>
       </section>
 
-      <section className="sticky top-0 z-20 border-b border-stone-200/80 bg-[#f8f1e6]/90 shadow-sm shadow-stone-900/5 backdrop-blur">
-        <div className="mx-auto max-w-[1600px] px-4 py-2.5 sm:px-6 lg:px-10">
-          <div className="grid gap-2 rounded-2xl border border-stone-200/70 bg-[#fffaf3]/75 p-2 shadow-[0_8px_24px_rgba(41,37,36,0.06)] ring-1 ring-white/60 lg:grid-cols-[minmax(360px,1fr)_220px_190px_auto_auto] lg:items-end">
-            <label className="block">
+      <section className="border-b border-stone-200/80 bg-[#f8f1e6]/90 shadow-sm shadow-stone-900/5 backdrop-blur lg:sticky lg:top-0 lg:z-20">
+        <div className="mx-auto max-w-[1600px] px-4 py-2 sm:px-6 lg:px-10 lg:py-2.5">
+          <div className="grid grid-cols-2 gap-2 rounded-2xl border border-stone-200/70 bg-[#fffaf3]/75 p-2 shadow-[0_8px_24px_rgba(41,37,36,0.06)] ring-1 ring-white/60 lg:grid-cols-[minmax(360px,1fr)_220px_190px_auto_auto] lg:items-end">
+            <label className="col-span-2 block lg:col-span-1">
               <span className="sr-only">Search products</span>
               <input
                 id="product-search"
